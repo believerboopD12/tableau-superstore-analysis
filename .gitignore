@@ -1,0 +1,39 @@
+# Tableau local state and temporary files
+.tableau/
+*.twb~
+*.twb.bak
+*.bak
+*.tmp
+*.log
+
+# Local recovery artifacts
+*.backup.twb
+*.pre-recovery-broken.twb
+
+# Large generated Tableau artifacts
+*.twbx
+*.hyper
+
+# Local data files are ignored except the verified project source.
+*.xls
+*.xlsx
+*.csv
+!data/
+!data/Superstore.xlsx
+
+# OS and editor metadata
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+
+# Curated Tableau screenshots
+screenshots/*
+!screenshots/README.md
+!screenshots/.gitkeep
+!screenshots/*.png
+
+# Tableau recovery / backup files
+*.backup.twb
+*.pre-recovery-broken.twb
